@@ -1,3 +1,5 @@
+**Written in 2020. No longer maintained. Kept for reference.**
+
 # Milo CSS Utilities
 An array of CSS Utility classes to be used in your Milo CSS-based framework.
 
